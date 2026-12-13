@@ -1,0 +1,32 @@
+assistantships:
+  - course: Deep Learning for Biomedical Science
+    term: Sem 1 AY 2025-26
+    institution: Nanyang Technological University
+    instructor: Professor Keng-Hwee Chiam
+    instructor_url: https://scholar.google.com/citations?user=ckeJIhsAAAAJ&hl=en/
+    resource_label: Course Content
+    resource_url: https://www.ntu.edu.sg/sbs/admissions/graduate/coursework/curriculum-courses/bs6204-deep-learning-for-biomedical-science
+  - course: Introduction to Computer Programming
+    term: Spring 2022
+    institution: Ashoka University
+    instructor: Professor Subhashis Banerjee
+    instructor_url: https://www.ashoka.edu.in/profile/subhashis-banerjee/
+    resource_label: Course Content
+    resource_url: /assets/pdf/ICPcontent.pdf
+  - course: Computational/Mathematical Biology
+    term: Monsoon 2021, Spring 2024
+    institution: Ashoka University
+    instructor: Professor Sudipta Tung
+    instructor_url: https://sites.google.com/site/sudiptatung/
+    resource_label: Course Website
+    resource_url: https://sites.google.com/ashoka.edu.in/mathbio-monsoon-2021-btllz4c/home?authuser=0
+
+workshops:
+  - title: IEEE Ashoka PySci Computational Biology Workshop
+    date: November 2023
+    resource_label: Hands-on exercise
+    resource_url: https://colab.research.google.com/drive/1cPBYgX1CtEnXMi8d2TaFXlIi-EYFqMut?usp=sharing
+  - title: Computer Science Society Tools for Web Scraping
+    date: October 2021
+    resource_label: Code
+    resource_url: https://github.com/cs-ashoka/web-scraping-workshop

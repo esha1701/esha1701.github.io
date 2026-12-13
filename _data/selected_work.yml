@@ -1,0 +1,47 @@
+- title: "Data-Efficiency with Comparable Accuracy: Personalized LSTM Neural Network Training for Blood Glucose Prediction in Type 1 Diabetes Management"
+  authors:
+    - name: Esha Manchanda
+      self: true
+    - name: Jialiu Zeng
+      url: https://www.lo-zeng-labs.com
+    - name: Chih Hung Lo
+      url: https://www.lo-zeng-labs.com
+  links:
+    - label: Publication
+      url: https://www.mdpi.com/2673-4540/6/10/115
+      icon: fas fa-link
+  description: >-
+    Accurate blood glucose forecasting is essential for automated insulin delivery systems for type 1 diabetes (T1D) management. However, two people can have completely different blood glucose dynamics under identical exogenous conditions, and current systems do not account for the unique disease patterns of a single individual. In this work, we built personalised blood glucose prediction models to address the inherent inter-patient variability in people with T1D. We find that personalised models trained on substantially less individual data achieve predictive accuracy comparable to models trained on aggregated multi-patient datasets, highlighting the potential for data-efficient, privacy-preserving, and adaptive glucose prediction systems tailored to individual physiology.
+
+- title: "Dysregulation of the Metabolic-Inflammatory Axis in Progressive Multiple Sclerosis"
+  authors:
+    - name: Esha Manchanda
+      self: true
+    - name: Eka Saipuljumri
+    - name: Jialiu Zeng
+      url: https://www.lo-zeng-labs.com
+    - name: Chih Hung Lo
+      url: https://www.lo-zeng-labs.com
+  links:
+    - label: Poster
+      url: /assets/img/SfnPosterpic.png
+      icon: fas fa-file-powerpoint
+  note: Presented as a talk and poster at SSBBI & Neuroscience Singapore 2024
+  description: >-
+    Metabolic impairments are shown to be implicated in the pathogenesis of neuroinflammatory diseases such as MS, and therapies aimed at enhancing metabolic functions could potentially attenuate neuroinflammation and open new avenues for treatment of progressive MS. In this study, we investigated the role of mitochondrial, autophagic, and lysosomal dysfunction in progressive MS, exploring their interconnected roles in driving neuroinflammation and neurodegeneration.
+
+- title: "Exploring the Epstein-Barr Virus-Multiple Sclerosis Link Through A Mathematical Model of Immune Response Dynamics"
+  links:
+    - label: Manuscript
+      url: /assets/pdf/Thesis.pdf
+      icon: far fa-file-pdf
+  description: >-
+    In my undergraduate thesis, I explored the relationship between the Epstein-Barr Virus (EBV) and Multiple Sclerosis. Through a mathematical modeling approach, my work studies the potential link between EBV and MS, closely examining the immune system's response to EBV infection. It investigates the role of T-cell exhaustion in uncontrolled EBV lytic activity in B cells, leading to chronic inflammation and potentially the development of MS.
+
+- title: "Model Agnostic Meta Learning For Disease Prediction From Metagenomic Data"
+  links:
+    - label: Project Report
+      url: /assets/pdf/ML4HM.pdf
+      icon: far fa-file-pdf
+  description: >-
+    In this work, I applied Model-Agnostic Meta-Learning (MAML) and few-shot learning to predict disease states from gut microbiome metagenomic profiles. The MAML model successfully generalized to new disease classification tasks with limited training samples and outperformed conventional neural networks.

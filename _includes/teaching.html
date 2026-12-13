@@ -1,0 +1,28 @@
+<div class="container mt-5">
+  <div class="post">
+    <header class="post-header">
+      <h2 style="font-weight: 400;">Teaching</h2>
+      <p>I really enjoy teaching, and inspired by my many great teachers, I adopt a constructivist teaching style—where I focus on guiding students to construct knowledge rather than passively absorb information.</p>
+    </header>
+    <article>
+      <h4 id="teaching">Teaching Assistantships</h4>
+      <ul>
+        {% for item in site.data.teaching.assistantships %}
+        <li>
+          <strong>{{ item.course }} ({{ item.term }})</strong>, {{ item.institution }}<br>
+          Taught by <a href="{{ item.instructor_url }}">{{ item.instructor }}</a> | <a href="{{ item.resource_url | relative_url }}">{{ item.resource_label }}</a>
+        </li>
+        {% endfor %}
+      </ul>
+      <h4 id="workshops-conducted">Workshops Conducted</h4>
+      <ul>
+        {% for item in site.data.teaching.workshops %}
+        <li>
+          <strong>{{ item.title }} ({{ item.date }})</strong><br>
+          [<a href="{{ item.resource_url }}">{{ item.resource_label }}</a>]
+        </li>
+        {% endfor %}
+      </ul>
+    </article>
+  </div>
+</div>
