@@ -1,8 +1,8 @@
 # Esha Manchanda's website
 
-This is the editable source for Esha's Jekyll website. The preview is published
-at <https://esha1701.github.io/esha-site-preview/>. Jekyll turns the Markdown
-files into the HTML that visitors see.
+This is the editable source for Esha's website at
+<https://esha1701.github.io/>. Jekyll turns the Markdown files into the HTML
+that visitors see.
 
 ## Publish a new essay
 
